@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="2" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-05T13:30:29 EET" name="Suite" finished-at="2025-11-05T13:31:08 EET" duration-ms="38951">
+    <groups>
+      <group name="Smoke">
+        <method signature="CartStore_google.FillForm(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:companyappiumtest.CartStore_google@7c137fd5]" name="FillForm" class="companyappiumtest.CartStore_google"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2025-11-05T13:30:29 EET" name="TestCart" finished-at="2025-11-05T13:31:08 EET" duration-ms="38951">
+      <class name="companyappiumtest.CartStore_google">
+        <test-method is-config="true" signature="ConfigerReport()[pri:0, instance:companyappiumtest.CartStore_google@7c137fd5]" started-at="2025-11-05T13:30:29 EET" name="ConfigerReport" finished-at="2025-11-05T13:30:29 EET" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfigerReport -->
+        <test-method is-config="true" signature="configuredriver()[pri:0, instance:companyappiumtest.CartStore_google@7c137fd5]" started-at="2025-11-05T13:30:29 EET" name="configuredriver" finished-at="2025-11-05T13:30:38 EET" duration-ms="9066" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configuredriver -->
+        <test-method signature="FillForm(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:companyappiumtest.CartStore_google@7c137fd5]" started-at="2025-11-05T13:30:38 EET" name="FillForm" data-provider="GetData" finished-at="2025-11-05T13:31:07 EET" duration-ms="29145" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ayaadel]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Argentina]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[female]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FillForm -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:companyappiumtest.CartStore_google@7c137fd5]" started-at="2025-11-05T13:31:07 EET" name="tearDown" finished-at="2025-11-05T13:31:08 EET" duration-ms="660" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- companyappiumtest.CartStore_google -->
+    </test> <!-- TestCart -->
+  </suite> <!-- Suite -->
+</testng-results>

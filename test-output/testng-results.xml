@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="3" total="4" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-04T21:48:24 EET" name="Suite" finished-at="2025-11-04T21:48:55 EET" duration-ms="31680">
+    <groups>
+      <group name="Smoke">
+        <method signature="CartStore_google.FillForm(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:companyappiumtest.CartStore_google@7c137fd5]" name="FillForm" class="companyappiumtest.CartStore_google"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2025-11-04T21:48:24 EET" name="TestCart" finished-at="2025-11-04T21:48:50 EET" duration-ms="26349">
+      <class name="companyappiumtest.CartStore_google">
+        <test-method is-config="true" signature="configuredriver()[pri:0, instance:companyappiumtest.CartStore_google@7c137fd5]" started-at="2025-11-04T21:48:24 EET" name="configuredriver" finished-at="2025-11-04T21:48:32 EET" duration-ms="7915" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configuredriver -->
+        <test-method signature="FillForm(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:companyappiumtest.CartStore_google@7c137fd5]" started-at="2025-11-04T21:48:32 EET" name="FillForm" data-provider="GetData" finished-at="2025-11-04T21:48:48 EET" duration-ms="16964" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ayaadel]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Argentina]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[female]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected:<0.0> but was:<280.97>]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected:<0.0> but was:<280.97>
+at org.testng.AssertJUnit.fail(AssertJUnit.java:65)
+at org.testng.AssertJUnit.failNotEquals(AssertJUnit.java:467)
+at org.testng.AssertJUnit.assertEquals(AssertJUnit.java:88)
+at org.testng.AssertJUnit.assertEquals(AssertJUnit.java:98)
+at companyappiumtest.CartStore_google.FillForm(CartStore_google.java:80)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:806)
+at org.testng.TestRunner.run(TestRunner.java:601)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:427)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:387)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FillForm -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:companyappiumtest.CartStore_google@7c137fd5]" started-at="2025-11-04T21:48:49 EET" name="tearDown" finished-at="2025-11-04T21:48:50 EET" duration-ms="570" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- companyappiumtest.CartStore_google -->
+    </test> <!-- TestCart -->
+    <test started-at="2025-11-04T21:48:55 EET" name="TestIOS" finished-at="2025-11-04T21:48:55 EET" duration-ms="1">
+    </test> <!-- TestIOS -->
+  </suite> <!-- Suite -->
+</testng-results>
